@@ -7,7 +7,7 @@ Zeqin Yu, Ye Tian, Jian Zhang, Jiangqun Ni, Lanyun Zhu, Alex Kot, Xudong Jiang
 * **[2026.12.03]** 🔥 Pixel-level masks for MLLM-Edit are now available: **[Download Pixel-level Masks](https://huggingface.co/datasets/Zegkim/MLLM-Edit-Mask)**.
 * **[2026.11.03]** 🔥 Released [MLLM-Edit v1](https://huggingface.co/datasets/Zegkim/MLLM-Edit/tree/main/MLLM-Edit-v1) and its [semi-automatic mask annotation](https://github.com/ZeqinYu/MLLM-Edit/tree/main/MLLM-Edit_Mask_Annotation_Pipeline) code. [MLLM-Edit v2](https://huggingface.co/datasets/Zegkim/MLLM-Edit/tree/main/MLLM-Edit-v2) is ready but substantially larger, and will be uploaded once our bandwidth quota resets.
 
-## License
+## ⚠️ License
 
 MLLM-Edit is provided for non-commercial academic research.
 ```
