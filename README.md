@@ -70,6 +70,18 @@ We provide the semi-automatic mask annotation pipeline used to construct MLLM-Ed
 
 **Available:** <img src="https://cdn.simpleicons.org/github" width="16" height="16" alt="GitHub"> [Mask Annotation Pipeline](./MLLM-Edit_Mask_Annotation_Pipeline)
 
+## License
+
+MLLM-Edit is provided for non-commercial academic research.
+
+1. Commercial Use: Commercial use requires prior written permission from the authors.
+
+2. Competitions: Use in competitions, challenges, or leaderboard submissions requires prior written permission. Normal academic research, benchmarking, and publications are permitted with proper citation.
+
+3. Redistribution: Redistribution or re-hosting of the original dataset and annotations is prohibited. Any public release of derivative datasets requires prior written permission.
+
+Please cite the original MLLM-Edit paper when using the dataset.
+
 ## Contact
 
 We welcome researchers to use MLLM-Edit and appreciate citations to our paper. If you have any questions or encounter any issues, please feel free to contact us at 📧 [kimjyu@foxmail.com](mailto:kimjyu@foxmail.com).
