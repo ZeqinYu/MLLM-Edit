@@ -84,7 +84,7 @@ We provide the semi-automatic mask annotation pipeline used to construct MLLM-Ed
 
 ## Contact
 
-We welcome researchers to use MLLM-Edit and appreciate citations to our paper. If you have any questions or encounter any issues, please feel free to contact us at 📧 [kimjyu@foxmail.com](mailto:kimjyu@foxmail.com).
+If you have any questions or encounter any issues, please feel free to contact us at 📧 [kimjyu@foxmail.com](mailto:kimjyu@foxmail.com).
 
 ## ✍️ Citation
 
