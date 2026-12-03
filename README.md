@@ -9,7 +9,7 @@ Zeqin Yu, Ye Tian, Jian Zhang, Jiangqun Ni, Lanyun Zhu, Alex Kot, Xudong Jiang
 
 ## License
 
-MLLM-Edit is provided for non-commercial academic research.
+We welcome researchers to use MLLM-Edit for non-commercial academic research, subject to the following terms:
 ```
 1. Commercial Use: Commercial use requires prior written permission from the authors.
 
