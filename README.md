@@ -73,13 +73,13 @@ We provide the semi-automatic mask annotation pipeline used to construct MLLM-Ed
 ## License
 
 MLLM-Edit is provided for non-commercial academic research.
-
+```
 1. Commercial Use: Commercial use requires prior written permission from the authors.
 
 2. Competitions: Use in competitions, challenges, or leaderboard submissions requires prior written permission. Normal academic research, benchmarking, and publications are permitted with proper citation.
 
 3. Redistribution: Redistribution or re-hosting of the original dataset and annotations is prohibited. Any public release of derivative datasets requires prior written permission.
-
+```
 Please cite the original MLLM-Edit paper when using the dataset.
 
 ## Contact
