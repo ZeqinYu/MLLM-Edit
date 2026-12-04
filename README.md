@@ -7,18 +7,6 @@ Zeqin Yu, Ye Tian, Jian Zhang, Jiangqun Ni, Lanyun Zhu, Alex Kot, Xudong Jiang
 * **[2026.12.03]** 🔥 Pixel-level masks for MLLM-Edit are now available: **[Download Pixel-level Masks](https://huggingface.co/datasets/Zegkim/MLLM-Edit-Mask)**.
 * **[2026.11.03]** 🔥 Released [MLLM-Edit v1](https://huggingface.co/datasets/Zegkim/MLLM-Edit/tree/main/MLLM-Edit-v1) and its [semi-automatic mask annotation](https://github.com/ZeqinYu/MLLM-Edit/tree/main/MLLM-Edit_Mask_Annotation_Pipeline) code. [MLLM-Edit v2](https://huggingface.co/datasets/Zegkim/MLLM-Edit/tree/main/MLLM-Edit-v2) is ready but substantially larger, and will be uploaded once our bandwidth quota resets.
 
-## License
-
-We welcome researchers to use MLLM-Edit for non-commercial academic research, subject to the following terms:
-```
-1. Commercial Use: Commercial use requires prior written permission from the authors.
-
-2. Competitions: Use in competitions, challenges, or leaderboard submissions requires prior written permission. Normal academic research, benchmarking, and publications are permitted with proper citation.
-
-3. Redistribution: Redistribution or re-hosting of the original dataset and annotations is prohibited. Any public release of derivative datasets requires prior written permission.
-```
-Please cite the original MLLM-Edit paper when using the dataset.
-
 ## Overview
 
 ![MLLM-Edit Pipeline](./assets/pipeline.svg)
@@ -81,6 +69,18 @@ MLLM-Edit/
 We provide the semi-automatic mask annotation pipeline used to construct MLLM-Edit, including candidate mask generation, a human annotation interface, and demonstration samples.
 
 **Available:** <img src="https://cdn.simpleicons.org/github" width="16" height="16" alt="GitHub"> [Mask Annotation Pipeline](./MLLM-Edit_Mask_Annotation_Pipeline)
+
+## License
+
+We welcome researchers to use MLLM-Edit for non-commercial academic research, subject to the following terms:
+```
+1. Commercial Use: Commercial use requires prior written permission from the authors.
+
+2. Competitions: Use in competitions, challenges, or leaderboard submissions requires prior written permission. Normal academic research, benchmarking, and publications are permitted with proper citation.
+
+3. Redistribution: Redistribution or re-hosting of the original dataset and annotations is prohibited. Any public release of derivative datasets requires prior written permission.
+```
+Please cite the original MLLM-Edit paper when using the dataset.
 
 ## Contact
 
